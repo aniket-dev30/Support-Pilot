@@ -1,0 +1,17 @@
+{
+  "name": "supportpilot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test-gemini.js && node test-swy.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/genai": "^2.16.0",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "dotenv": "^17.4.2"
+  }
+}
